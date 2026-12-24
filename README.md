@@ -1,5 +1,4 @@
-# Hello, folks! <img src="https://github.com/duonghb53/duonghb53/blob/main/wave.gif" width="30px">
-
+# Hello, folks!
 <a href="https://app.daily.dev/duonghb53"><img src="https://api.daily.dev/devcards/v2/dgJX4qrV91ulVIWcfq3mb.png?type=default&r=uy5" width="356" alt="Duong Ha Bao's Dev Card"/></a>
 
 
